@@ -1,0 +1,14 @@
+{
+  "image": "outputs/download.jpeg",
+  "unit": "sqft",
+  "meters_per_pixel": 0.005,
+  "paintable_pixels": 135277.0,
+  "paintable_area_m2": 3.3819250000000003,
+  "paintable_area_sqft": 36.4027025075,
+  "config": {
+    "seg_model": "nvidia/segformer-b0-finetuned-ade-512-512",
+    "depth_model": "Intel/dpt-large",
+    "calibration_mode": "rectangle",
+    "use_depth_correction": false
+  }
+}

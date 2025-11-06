@@ -1,0 +1,14 @@
+{
+  "image": "outputs/Our coziest room in the house!.jpeg",
+  "unit": "sqft",
+  "meters_per_pixel": 0.005,
+  "paintable_pixels": 359178.0,
+  "paintable_area_m2": 8.97945,
+  "paintable_area_sqft": 96.653901855,
+  "config": {
+    "seg_model": "nvidia/segformer-b0-finetuned-ade-512-512",
+    "depth_model": "Intel/dpt-large",
+    "calibration_mode": "rectangle",
+    "use_depth_correction": false
+  }
+}
